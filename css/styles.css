@@ -34,6 +34,7 @@ a { color: inherit; }
 .nav.is-scrolled {
   background: rgba(247, 239, 233, .92);
   backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   box-shadow: 0 1px 0 rgba(31, 26, 24, .08);
   padding-block: 12px;
 }
@@ -247,6 +248,8 @@ a { color: inherit; }
     opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s;
   }
   .nav.is-open .nav__links { opacity: 1; visibility: visible; }
+  /* el difuminado de la barra encerraba el menú dentro de ella al bajar */
+  .nav.is-open, .nav.is-open.is-scrolled { backdrop-filter: none; -webkit-backdrop-filter: none; background: var(--cream); box-shadow: none; }
   .nav__links a { font-size: .9rem; }
   .nav__links a:not(.nav__cta) { display: block; }
   .hero { padding: 96px 20px 60px; gap: 34px; }
