@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luz Lombardelli | Makeup Artist · Mar del Plata</title>
+  <meta name="description" content="Maquillaje social, para eventos y artístico en Mar del Plata. Luz Lombardelli, makeup artist.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <a href="#inicio" class="nav__logo">LL</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav__links" id="navLinks">
+      <a href="#servicios">Servicios</a>
+      <a href="#galeria">Trabajos</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#contacto" class="nav__cta">Pedí tu turno</a>
+    </nav>
+  </header>
+
+  <!-- INICIO -->
+  <section class="hero" id="inicio">
+    <div class="hero__text">
+      <div class="monogram" aria-hidden="true">
+        <span class="monogram__letters">LL</span>
+      </div>
+      <h1 class="hero__name">Luz Lombardelli</h1>
+      <p class="hero__role">Makeup Artist</p>
+      <p class="hero__lead">Maquillaje social, para eventos y artístico.<br>Resaltando tu belleza para cada ocasión.</p>
+      <p class="hero__place">📍 Mar del Plata</p>
+      <div class="hero__buttons">
+        <a href="#contacto" class="btn btn--dark">Reservá tu turno</a>
+        <a href="#galeria" class="btn btn--line">Ver trabajos</a>
+      </div>
+    </div>
+    <div class="hero__collage" id="heroCollage" aria-hidden="true">
+      <div class="hero__img hero__img--1"></div>
+      <div class="hero__img hero__img--2"></div>
+      <div class="hero__img hero__img--3"></div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="section" id="servicios">
+    <p class="eyebrow">Lo que hago</p>
+    <h2 class="title">Servicios</h2>
+    <div class="services">
+      <article class="service">
+        <span class="service__num">01</span>
+        <div class="service__img"><img src="img/servicios/social.jpg" alt="Maquillaje social" loading="lazy"></div>
+        <h3>Social</h3>
+        <p>Maquillaje para salidas, sesiones de fotos, reuniones o cualquier momento en que quieras verte y sentirte increíble.</p>
+      </article>
+      <article class="service">
+        <span class="service__num">02</span>
+        <div class="service__img"><img src="img/servicios/eventos.jpg" alt="Maquillaje eventos" loading="lazy"></div>
+        <h3>Eventos</h3>
+        <p>Casamientos, 15 años, egresos y fiestas. Un maquillaje de larga duración pensado para fotos y para toda la noche.</p>
+      </article>
+      <article class="service">
+        <span class="service__num">03</span>
+        <div class="service__img"><img src="img/servicios/artistico.jpg" alt="Maquillaje artístico" loading="lazy"></div>
+        <h3>Artístico</h3>
+        <p>Fantasía, caracterización, body painting y maquillaje temático para disfraces, shows y producciones.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section class="section section--tint" id="galeria">
+    <p class="eyebrow">Recién salido de Instagram</p>
+    <h2 class="title">Mis trabajos</h2>
+    <p class="gallery__note" id="galleryNote"></p>
+    <div class="gallery" id="gallery"></div>
+    <div class="center">
+      <a class="btn btn--line" id="igLink" target="_blank" rel="noopener">Ver más en Instagram</a>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section class="section about" id="sobre-mi">
+    <div class="about__badge">
+      <span class="monogram__letters">LL</span>
+      <span class="about__badge-name">Luz Lombardelli</span>
+      <span class="about__badge-role">Makeup Artist</span>
+    </div>
+    <div class="about__text">
+      <p class="eyebrow">Hola, soy Luz</p>
+      <h2 class="title title--left">Sobre mí</h2>
+      <!-- ✏️ Este texto es de ejemplo: cambialo por el de Luz -->
+      <p>Soy maquilladora profesional en Mar del Plata. Me apasiona acompañarte en tus momentos especiales y lograr un maquillaje que se adapte a vos, a tu estilo y a la ocasión.</p>
+      <p>Trabajo tanto maquillaje social y de eventos como maquillaje artístico y de fantasía, siempre con productos de calidad y mucho cuidado en cada detalle.</p>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section contact" id="contacto">
+    <p class="eyebrow">Turnos</p>
+    <h2 class="title">Reservá tu turno</h2>
+    <p class="contact__lead">Escribime por Instagram o WhatsApp y coordinamos día, horario y el maquillaje que buscás.</p>
+    <div class="contact__buttons" id="contactButtons"></div>
+  </section>
+
+  <footer class="footer">
+    <span class="monogram__letters monogram__letters--small">LL</span>
+    <p>Luz Lombardelli · Makeup Artist · Mar del Plata</p>
+    <p class="footer__small">© <span id="year"></span></p>
+  </footer>
+
+  <!-- Visor de fotos -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" id="lbClose" aria-label="Cerrar">×</button>
+    <button class="lightbox__arrow lightbox__arrow--prev" id="lbPrev" aria-label="Anterior">‹</button>
+    <figure class="lightbox__figure">
+      <img id="lbImg" alt="">
+      <figcaption>
+        <p id="lbCaption"></p>
+        <a id="lbLink" target="_blank" rel="noopener">Ver en Instagram ↗</a>
+      </figcaption>
+    </figure>
+    <button class="lightbox__arrow lightbox__arrow--next" id="lbNext" aria-label="Siguiente">›</button>
+  </div>
+
+  <script src="config.js"></script>
+  <!-- Este archivo lo genera solo el actualizador de Instagram -->
+  <script src="data/posts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
